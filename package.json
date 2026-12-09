@@ -90,6 +90,9 @@
       "\\.(css)$": "<rootDir>/src/test/mocks/css.js",
       "\\.svg": "<rootDir>/src/test/mocks/svg.js"
     },
+    "transform": {
+      "\\.m?[jt]sx?$": "babel-jest"
+    },
     "transformIgnorePatterns": [
       "/node_modules/(?!d3|d3-array|internmap|delaunator|robust-predicates)"
     ]
